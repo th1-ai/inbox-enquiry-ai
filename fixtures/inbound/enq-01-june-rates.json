@@ -1,0 +1,14 @@
+{
+  "id": "enq-01-june-rates",
+  "thread_id": "<enq-01-june-rates@guest.example.com>",
+  "message_id": "<enq-01-june-rates@guest.example.com>",
+  "from": "dana.whitfield@example.com",
+  "from_name": "Dana Whitfield",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Rates for 3 nights in June",
+  "body": "Hello,\n\nWe would like to stay 3 nights from June 12 to June 15, 2 adults. Could you send me your rates and what you have available?\n\nThank you,\nDana Whitfield",
+  "received_at": "2026-05-18T14:05:00Z",
+  "folder": "INBOX"
+}

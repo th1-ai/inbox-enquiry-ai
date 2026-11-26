@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Enquiry AI's own knobs. `make setup` copies this to
+# config/agent.yaml; edit that copy, this example stays as a clean reference.
+#
+# The agent answers rate and availability emails with a priced quote. Every
+# reply is a draft that waits for a person (mode: shadow also blocks the send).
+# ---------------------------------------------------------------------------
+
+# This agent's code in the shared handoff folder (inbox-handoff/1).
+agent_code: enquiry
+slug: inbox-enquiry-ai
+
+# This agent reads the PMS only through a rates.csv / rooms.csv export (or the
+# mock files under fixtures/hotel). It never reads messaging.
+systems_used: [email, pms]
+
+# --- Where the work comes from (contract section 12.1) ----------------------
+intake:
+  mode: auto            # auto | handoff | imap
+  gate_confidence: 0.80 # imap mode: the gate must be at least this sure the email is ours
+
+handoff:
+  dir: ../inbox-handoff # shared folder; relative paths resolve from the repo root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# --- Mailboxes (imap mode, and where replies are sent from) -----------------
+# Credentials come from <env_prefix>EMAIL_PASSWORD, <env_prefix>IMAP_HOST and so
+# on. An empty env_prefix uses the plain EMAIL_PASSWORD / IMAP_HOST variables.
+mailboxes:
+  - name: reservations
+    address: reservations@example.com
+    env_prefix: ""
+
+# Machine mail from these sender domains is never ignored by the prefilter. This
+# agent does not handle OTA notices; the list only stops them being dropped
+# before the gate has a look.
+ota:
+  sender_domains: [booking.com, expedia.com]
+
+# --- The quote ---------------------------------------------------------------
+enquiry:
+  max_options: 3          # room types offered in one reply
+  max_nights: 21          # longer stays go to a person
+  quote_valid_hours: 48   # valid_until = sent_at + this
+  assumed_adults: 2       # used when dates are known but the guest count is not
+  confidence_floor: 0.80  # extract confidence under this -> needs_human
+  alt_date_steps: [-1, 1, -2, 2, -3, 3, -7, 7]   # days to shift a full stay, in order
+  alt_date_keep: 2        # how many nearby stays to offer
+  accepted_intents: [rate_availability, new_booking_request, quote_reply, thread_reply]
+
+# Requests this large belong to the groups agent (or a person).
+groups:
+  min_rooms: 5
+  min_guests: 10
+
+# --- Autonomy: every guest-facing action is locked to `draft` in v1 ---------
+# The value `send` is refused at startup with one readable line.
+autonomy:
+  quote_reply: draft
+  clarify_reply: draft
+  thread_reply: draft
+
+# --- Scheduled jobs (make schedule ARGS="--all" prints one snippet per job) --
+schedule:
+  main:
+    command: tools/run.py --once
+    cadence: "*/2 * * * *"     # every 2 minutes
+
+# --- LLM overrides (optional) -----------------------------------------------
+# llm:
+#   effort: medium

@@ -1,0 +1,5 @@
+id,name,max_occupancy,count,rank
+deluxe-king,Deluxe King,3,30,1
+std-queen,Standard Queen,2,40,2
+double-double,Double Double,4,30,3
+jr-suite,Junior Suite,4,20,4

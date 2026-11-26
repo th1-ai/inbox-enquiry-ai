@@ -1,0 +1,16 @@
+{
+  "id": "enq-04-book-the-deluxe",
+  "thread_id": "<enq-04-book-the-deluxe@guest.example.com>",
+  "message_id": "<enq-04-book-the-deluxe@guest.example.com>",
+  "from": "dana.whitfield@example.com",
+  "from_name": "Dana Whitfield",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Re: Your quote for 12-15 June [Q-ENQ-20260518-0001]",
+  "body": "Yes please, book the Deluxe King for us.\n\nDana",
+  "received_at": "2026-05-19T16:45:00Z",
+  "folder": "INBOX",
+  "in_reply_to": "<sent-q1@mail.example.com>",
+  "references": "<sent-q1@mail.example.com>"
+}

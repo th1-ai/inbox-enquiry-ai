@@ -1,0 +1,17 @@
+{
+  "check_in": null,
+  "check_out": null,
+  "nights": 5,
+  "adults": 2,
+  "children": 0,
+  "rooms": 1,
+  "room_preference": "Doppelzimmer",
+  "rate_preference": null,
+  "questions": [
+    "Was kostet ein Doppelzimmer pro Nacht?"
+  ],
+  "language": "de",
+  "stance": "none",
+  "confidence": 0.9,
+  "date_text": "im August"
+}

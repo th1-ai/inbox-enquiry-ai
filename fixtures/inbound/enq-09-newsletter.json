@@ -1,0 +1,16 @@
+{
+  "id": "enq-09-newsletter",
+  "thread_id": "<enq-09-newsletter@guest.example.com>",
+  "message_id": "<enq-09-newsletter@guest.example.com>",
+  "from": "deals@news.example.com",
+  "from_name": "Travel Weekly Deals",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Spring offers for hoteliers",
+  "body": "Great offers on hotel supplies this spring. Unsubscribe any time.",
+  "received_at": "2026-05-20T16:00:00Z",
+  "folder": "INBOX",
+  "list_unsubscribe": "<mailto:unsubscribe@news.example.com>",
+  "precedence": "bulk"
+}

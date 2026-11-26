@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_736d4412203de560_1",
+  "dedup_key": "736d4412203de560",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-05-18T10:00:00Z",
+  "updated_at": "2026-05-18T10:00:00Z",
+  "expires_at": "2026-06-30T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<enq-02-weekend@guest.example.com>",
+    "thread_id": "<enq-02-weekend@guest.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "priya.raman@example.com",
+    "from_name": "Priya Raman",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "A room for the weekend of the 20th",
+    "received_at": "2026-05-19T09:30:00Z",
+    "language": "en",
+    "body_text": "Hi there,\n\nDo you have a room for the weekend of June 20th? It would be two of us.\n\nThanks,\nPriya",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "enquiry",
+    "intent": "rate_availability",
+    "confidence": 0.91,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-05-18T08:00:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "fixture"
+    }
+  ],
+  "result": null
+}

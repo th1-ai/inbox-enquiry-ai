@@ -1,0 +1,9 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.97,
+  "needs_person": true,
+  "reasons": [
+    "complaint about a past stay, not a rate question"
+  ]
+}

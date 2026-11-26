@@ -1,0 +1,20 @@
+# knowledge/rate-rules.yaml - how a quote is priced beyond the nightly rate.
+# Copy this to knowledge/rate-rules.yaml and edit. Amounts are in hotel.currency.
+# The nightly rates themselves come from rates.csv (see docs/integrations.md).
+
+# Local tax shown as its own line: this x guests x nights. Use 0 if there is none.
+city_tax_per_person_night: 3.50
+
+# true  = the nightly rates already include VAT / sales tax (the quote says "taxes included")
+# false = the quote says "plus VAT"
+vat_included: true
+
+# Optional rate plans. Each plan is a computed variant of the flexible total,
+# rounded to whole currency units. Delete a plan to stop offering it.
+plans:
+  non_refundable:
+    label: "Non-refundable"
+    percent: -10            # 10 percent off the flexible room total
+  breakfast:
+    label: "With breakfast"
+    per_person_night: 18    # added for every guest and every night

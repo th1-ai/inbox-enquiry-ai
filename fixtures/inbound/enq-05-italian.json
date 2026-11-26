@@ -1,0 +1,14 @@
+{
+  "id": "enq-05-italian",
+  "thread_id": "<enq-05-italian@guest.example.com>",
+  "message_id": "<enq-05-italian@guest.example.com>",
+  "from": "marco.bellini@example.com",
+  "from_name": "Marco Bellini",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Prezzo camera giugno",
+  "body": "Buongiorno,\n\nvorrei sapere il prezzo di una camera dal 22 al 25 giugno per due persone.\n\nGrazie,\nMarco Bellini",
+  "received_at": "2026-05-20T07:10:00Z",
+  "folder": "INBOX"
+}

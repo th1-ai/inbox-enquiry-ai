@@ -1,0 +1,14 @@
+{
+  "id": "enq-02-weekend",
+  "thread_id": "<enq-02-weekend@guest.example.com>",
+  "message_id": "<enq-02-weekend@guest.example.com>",
+  "from": "priya.raman@example.com",
+  "from_name": "Priya Raman",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "A room for the weekend of the 20th",
+  "body": "Hi there,\n\nDo you have a room for the weekend of June 20th? It would be two of us.\n\nThanks,\nPriya",
+  "received_at": "2026-05-19T09:30:00Z",
+  "folder": "INBOX"
+}

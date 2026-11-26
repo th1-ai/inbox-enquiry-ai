@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_a621c74640dc904b_1",
+  "dedup_key": "a621c74640dc904b",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-05-19T12:00:00Z",
+  "updated_at": "2026-05-19T12:00:00Z",
+  "expires_at": "2026-06-30T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<enq-04-book-the-deluxe@guest.example.com>",
+    "thread_id": "<enq-04-book-the-deluxe@guest.example.com>",
+    "in_reply_to": "<sent-q1@mail.example.com>",
+    "references": "<sent-q1@mail.example.com>",
+    "from_email": "dana.whitfield@example.com",
+    "from_name": "Dana Whitfield",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Re: Your quote for 12-15 June [Q-ENQ-20260518-0001]",
+    "received_at": "2026-05-19T16:45:00Z",
+    "language": "en",
+    "body_text": "Yes please, book the Deluxe King for us.\n\nDana",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "enquiry",
+    "intent": "quote_reply",
+    "confidence": 0.91,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "Q-ENQ-20260518-0001",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-05-18T08:00:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "fixture"
+    }
+  ],
+  "result": null
+}

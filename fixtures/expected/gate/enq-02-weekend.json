@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "rate_availability",
+  "confidence": 0.93,
+  "needs_person": false,
+  "reasons": [
+    "asks for a room for a weekend"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "rate_availability",
+  "confidence": 0.97,
+  "needs_person": false,
+  "reasons": [
+    "asks for rates and availability for 12-15 June"
+  ]
+}

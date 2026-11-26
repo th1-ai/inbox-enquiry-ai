@@ -1,0 +1,14 @@
+{
+  "id": "enq-03-six-rooms",
+  "thread_id": "<enq-03-six-rooms@guest.example.com>",
+  "message_id": "<enq-03-six-rooms@guest.example.com>",
+  "from": "jordan.ellis@example.com",
+  "from_name": "Jordan Ellis",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Rates for 6 rooms in July",
+  "body": "Good morning,\n\nWe are planning a family reunion on July 10 to 12 and need 6 rooms for 14 guests (12 adults and 2 children). What would the rates be?\n\nJordan Ellis",
+  "received_at": "2026-05-19T11:20:00Z",
+  "folder": "INBOX"
+}

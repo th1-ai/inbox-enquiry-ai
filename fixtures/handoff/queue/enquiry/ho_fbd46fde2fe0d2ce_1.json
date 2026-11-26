@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_fbd46fde2fe0d2ce_1",
+  "dedup_key": "fbd46fde2fe0d2ce",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-05-18T09:00:00Z",
+  "updated_at": "2026-05-18T09:00:00Z",
+  "expires_at": "2026-06-30T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<enq-01-june-rates@guest.example.com>",
+    "thread_id": "<enq-01-june-rates@guest.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "dana.whitfield@example.com",
+    "from_name": "Dana Whitfield",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Rates for 3 nights in June",
+    "received_at": "2026-05-18T14:05:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nWe would like to stay 3 nights from June 12 to June 15, 2 adults. Could you send me your rates and what you have available?\n\nThank you,\nDana Whitfield",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "enquiry",
+    "intent": "rate_availability",
+    "confidence": 0.91,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-05-18T08:00:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "fixture"
+    }
+  ],
+  "result": null
+}

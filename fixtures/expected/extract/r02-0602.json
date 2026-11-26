@@ -1,0 +1,15 @@
+{
+  "check_in": null,
+  "check_out": null,
+  "nights": 1,
+  "adults": 1,
+  "children": 0,
+  "rooms": 1,
+  "room_preference": "Junior Suite",
+  "rate_preference": null,
+  "questions": [],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.9,
+  "date_text": "a Saturday night next month"
+}

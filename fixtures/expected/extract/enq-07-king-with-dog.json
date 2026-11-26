@@ -1,0 +1,18 @@
+{
+  "check_in": "2026-06-23",
+  "check_out": "2026-06-25",
+  "nights": 2,
+  "adults": 2,
+  "children": 1,
+  "rooms": 1,
+  "room_preference": "king bed",
+  "rate_preference": null,
+  "questions": [
+    "Do you allow dogs?"
+  ],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.95,
+  "date_text": "Tuesday June 23 for 2 nights",
+  "budget": 250
+}

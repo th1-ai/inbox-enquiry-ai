@@ -1,0 +1,14 @@
+{
+  "id": "enq-07-king-with-dog",
+  "thread_id": "<enq-07-king-with-dog@guest.example.com>",
+  "message_id": "<enq-07-king-with-dog@guest.example.com>",
+  "from": "lena.novak@example.com",
+  "from_name": "Lena Novak",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "King room Tuesday, with our dog",
+  "body": "Hello,\n\nWe are looking for a king bed room from Tuesday June 23 for 2 nights. 2 adults and 1 child, and we would like to stay under $250 a night. Do you allow dogs?\n\nBest,\nLena",
+  "received_at": "2026-05-20T13:40:00Z",
+  "folder": "INBOX"
+}

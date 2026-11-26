@@ -1,0 +1,14 @@
+{
+  "id": "enq-06-no-dates",
+  "thread_id": "<enq-06-no-dates@guest.example.com>",
+  "message_id": "<enq-06-no-dates@guest.example.com>",
+  "from": "sam.okafor@example.com",
+  "from_name": "Sam Okafor",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Availability?",
+  "body": "Hi, do you have anything free? And how much is it? Thanks, Sam",
+  "received_at": "2026-05-20T10:02:00Z",
+  "folder": "INBOX"
+}

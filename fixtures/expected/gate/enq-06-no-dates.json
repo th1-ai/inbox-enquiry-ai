@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "rate_availability",
+  "confidence": 0.85,
+  "needs_person": false,
+  "reasons": [
+    "asks if anything is free and the price, no dates"
+  ]
+}

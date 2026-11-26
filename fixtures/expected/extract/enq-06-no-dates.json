@@ -1,0 +1,14 @@
+{
+  "check_in": null,
+  "check_out": null,
+  "nights": null,
+  "adults": null,
+  "children": null,
+  "rooms": null,
+  "room_preference": null,
+  "rate_preference": null,
+  "questions": [],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.9
+}

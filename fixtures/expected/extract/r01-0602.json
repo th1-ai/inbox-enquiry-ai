@@ -1,0 +1,17 @@
+{
+  "check_in": "2026-06-12",
+  "check_out": "2026-06-15",
+  "nights": 3,
+  "adults": 2,
+  "children": 0,
+  "rooms": 1,
+  "room_preference": "Deluxe",
+  "rate_preference": null,
+  "questions": [
+    "Is breakfast included?"
+  ],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.95,
+  "date_text": "from 12 to 15 June"
+}

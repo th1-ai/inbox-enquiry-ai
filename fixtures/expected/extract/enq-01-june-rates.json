@@ -1,0 +1,15 @@
+{
+  "check_in": "2026-06-12",
+  "check_out": "2026-06-15",
+  "nights": 3,
+  "adults": 2,
+  "children": 0,
+  "rooms": 1,
+  "room_preference": null,
+  "rate_preference": null,
+  "questions": [],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.95,
+  "date_text": "June 12 to June 15"
+}

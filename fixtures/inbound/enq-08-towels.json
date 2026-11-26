@@ -1,0 +1,14 @@
+{
+  "id": "enq-08-towels",
+  "thread_id": "<enq-08-towels@guest.example.com>",
+  "message_id": "<enq-08-towels@guest.example.com>",
+  "from": "chris.baker@example.com",
+  "from_name": "Chris Baker",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Towels in room 412",
+  "body": "Hello,\n\nDuring our stay last week the towels in room 412 were never replaced, even after we asked twice. I would like to speak to a manager.\n\nChris Baker",
+  "received_at": "2026-05-20T15:15:00Z",
+  "folder": "INBOX"
+}

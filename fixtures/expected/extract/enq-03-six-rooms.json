@@ -1,0 +1,15 @@
+{
+  "check_in": null,
+  "check_out": null,
+  "nights": null,
+  "adults": 12,
+  "children": 2,
+  "rooms": 6,
+  "room_preference": null,
+  "rate_preference": null,
+  "questions": [],
+  "language": "en",
+  "stance": "none",
+  "confidence": 0.9,
+  "date_text": "July 10 to 12"
+}

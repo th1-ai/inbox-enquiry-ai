@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_4b9dc7a0ae2ada2b_1",
+  "dedup_key": "4b9dc7a0ae2ada2b",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-05-19T14:00:00Z",
+  "updated_at": "2026-05-19T14:00:00Z",
+  "expires_at": "2026-06-30T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<enq-06-no-dates@guest.example.com>",
+    "thread_id": "<enq-06-no-dates@guest.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "sam.okafor@example.com",
+    "from_name": "Sam Okafor",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Availability?",
+    "received_at": "2026-05-20T10:02:00Z",
+    "language": "en",
+    "body_text": "Hi, do you have anything free? And how much is it? Thanks, Sam",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "enquiry",
+    "intent": "rate_availability",
+    "confidence": 0.91,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-05-18T08:00:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "fixture"
+    }
+  ],
+  "result": null
+}

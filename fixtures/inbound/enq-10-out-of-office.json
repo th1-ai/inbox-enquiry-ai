@@ -1,0 +1,15 @@
+{
+  "id": "enq-10-out-of-office",
+  "thread_id": "<enq-10-out-of-office@guest.example.com>",
+  "message_id": "<enq-10-out-of-office@guest.example.com>",
+  "from": "alex.moreno@example.com",
+  "from_name": "Alex Moreno",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Out of office: Rates for June",
+  "body": "I am out of the office until June 1 and will reply when I am back.",
+  "received_at": "2026-05-20T16:30:00Z",
+  "folder": "INBOX",
+  "auto_submitted": "auto-replied"
+}
