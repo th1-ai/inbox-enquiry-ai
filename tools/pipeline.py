@@ -34,7 +34,7 @@ from core.adapters.base import AdapterError  # noqa: E402
 from core.config import AdapterConfig, ConfigError, Settings, repo_root  # noqa: E402
 from core.llm import LLMSchemaError, complete  # noqa: E402
 from core.log import get_logger  # noqa: E402
-from core.store import Item, Store, utcnow  # noqa: E402
+from core.store import Item, Store, sql_name, utcnow  # noqa: E402
 from core.templates import build_prompt  # noqa: E402
 from tools import handoff as ho  # noqa: E402
 from tools import intake  # noqa: E402
@@ -230,7 +230,7 @@ def quote_for_item(store: Store, item_id: str) -> dict | None:
 def set_quote_status(store: Store, quote_id: str, status: str, **extra: Any) -> None:
     sets, params = ["status=?"], [status]
     for key, value in extra.items():
-        sets.append(f"{key}=?")
+        sets.append(f"{sql_name(key)}=?")
         params.append(value)
     params.append(quote_id)
     store.db.execute(f"UPDATE quotes SET {', '.join(sets)} WHERE quote_id=?", params)
